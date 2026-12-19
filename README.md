@@ -1,5 +1,7 @@
 # Go SRE Toolkit — small tools, real reliability work
 
+![ci](https://github.com/purushottam-borase/go-sre-toolkit/actions/workflows/ci.yml/badge.svg)
+
 Go is the language of the cloud-native ecosystem (Kubernetes, Prometheus, Terraform are all Go).
 This repo is my Go learning path made useful: small, single-binary SRE tools with tests.
 

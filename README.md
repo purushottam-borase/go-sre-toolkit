@@ -26,4 +26,4 @@ go test ./...
 - [ ] Burn-rate calculator CLI (SLO math from the observability lab)
 - [ ] Kubernetes operator basics (controller-runtime)
 
-— Purushottam Borase · github.com/devopsparth
+— Purushottam Borase · github.com/purushottam-borase
